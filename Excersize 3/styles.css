@@ -1,0 +1,111 @@
+/* General page styling */
+body {
+    background-color: #d1d1d1; /* Light grey background */
+    font-family: serif;        /* Serif font */
+    margin: 0;
+    padding: 20px;
+    color: #1a1a1a;            /* Dark text color */
+}
+
+/* Header section */
+.header {
+    text-align: center;        /* Centered content */
+    margin-bottom: 30px;
+}
+
+/* Main title */
+.header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+/* Navigation links */
+.nav a {
+    margin: 0 15px;
+    color: blue;
+    text-decoration: underline;
+}
+
+/* Top Section: Flexbox layout for text and image */
+.top-section {
+    display: flex;             /* Side-by-side layout */
+    align-items: flex-start;   /* Align image with top of text */
+    width: 100%;
+}
+
+/* Text container on left side */
+.text-section {
+    width: 60%;                /* Takes 60% of horizontal space */
+    padding-right: 40px;
+    box-sizing: border-box;
+    text-align: justify;
+    line-height: 1.4;
+}
+
+/* Paragraph styling */
+.large-text {
+    font-size: 25px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* Highland Cow image on right side */
+.top-image {
+    width: 40%;                /* Takes remaining 40% */
+    height: auto;
+}
+
+/* Gallery Section */
+.gallery {
+    line-height: 0;            /* Removes gaps between inline elements */
+    font-size: 0;              /* Removes whitespace in inline-block */
+    width: 100%;
+}
+
+/* Video styling */
+.video {
+    width: 60%;
+    height: 350px;
+    object-fit: cover;
+    display: inline-block;
+    margin: 0;
+    padding: 0;
+    border: none;
+    vertical-align: top;
+}
+
+/* Images width 40% */
+.img40 {
+    width: 40%;
+    height: 350px;
+    object-fit: cover;
+    display: inline-block;
+    margin: 0;
+    padding: 0;
+    border: none;
+    vertical-align: top;
+}
+
+/* Images width 50% */
+.img50 {
+    width: 50%;
+    height: 350px;
+    object-fit: cover;
+    display: inline-block;
+    margin: 0;
+    padding: 0;
+    border: none;
+    vertical-align: top;
+}
+
+/* Images width 60% */
+.img60 {
+    width: 60%;
+    height: 350px;
+    object-fit: cover;
+    display: inline-block;
+    margin: 0;
+    padding: 0;
+    border: none;
+    vertical-align: top;
+}
